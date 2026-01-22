@@ -1,6 +1,8 @@
 # Hi, I’m Tommy Santarelli 👋
 
-🎓 Business Analytics student at the University of Notre Dame (Mendoza College of Business)  
+I'm a Business Analytics student at the University of Notre Dame (Mendoza College of Business)  
+
+🎓 Currently taking Introduction to Data Science
 📊 Passionate about data-driven decision making, sports analytics, and applied analytics  
 🏈 Member of Notre Dame Football Analytics Club  
 🤝 Committed to leadership, service, and teamwork
