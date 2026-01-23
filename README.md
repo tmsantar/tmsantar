@@ -1,4 +1,4 @@
-![Analytics Banner](https://www.knowi.com/wp-content/uploads/2019/12/Big-Data-Banner.jpg)
+![Analytics Banner](https://github.com/tmsantar/tmsantar/blob/main/assets/what-is-data-analytics-mads.jpg)
 
 # Hi, I’m Tommy Santarelli 👋
 I’m a Business Analytics student at the University of Notre Dame (Mendoza College of Business).
