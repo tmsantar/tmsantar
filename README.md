@@ -1,3 +1,5 @@
+![Analytics Banner](https://images.pexels.com/photos/19891030/pexels-photo-19891030.jpeg)
+
 # Hi, I’m Tommy Santarelli 👋
 I’m a Business Analytics student at the University of Notre Dame (Mendoza College of Business).
 
