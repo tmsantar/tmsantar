@@ -1,4 +1,4 @@
-![Analytics Banner](https://images.pexels.com/photos/19891030/pexels-photo-19891030.jpeg)
+![Analytics Banner](https://www.knowi.com/wp-content/uploads/2019/12/Big-Data-Banner.jpg)
 
 # Hi, I’m Tommy Santarelli 👋
 I’m a Business Analytics student at the University of Notre Dame (Mendoza College of Business).
