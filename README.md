@@ -40,7 +40,7 @@ Here are some of the projects I’ve worked on:
 
 ## 🎯 Interests
 
-- Sports analytics • Faith & service • Coding • Statistics • Fitness • Travel • Pittsburgh Steelers  
+- Sports analytics • Faith & Service • Coding • Statistics • Fitness • Travel • Pittsburgh Steelers  
 
 ---
 
