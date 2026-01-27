@@ -23,9 +23,9 @@ Here are some of the projects I’ve worked on:
 
 - **Programming Languages**: Python, R, SQL  
 - **Data Visualization**: Power BI, Tableau  
-- **Data Analysis & Modeling**: Predictive Analytics, Regression, Machine Learning  
+- **Data Analysis & Modeling**: Predictive Analytics, Machine Learning  
 - **Tools**: Excel, PowerPoint  
-- **Other**: Git, Jupyter Notebooks, Pandas, NumPy  
+- **Other**: Jupyter Notebooks, Pandas, NumPy  
 
 ---
 
