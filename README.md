@@ -29,11 +29,11 @@ Here are some of the projects I’m working on:
 
 ## 🛠️ Technical Skills
 
-- **Programming Languages**: Python, R, SQL  
-- **Data Visualization**: Power BI, Tableau  
-- **Data Analysis & Modeling**: Predictive Analytics, Machine Learning  
-- **Tools**: Excel, PowerPoint  
-- **Other**: Jupyter Notebooks, Pandas, NumPy  
+- **Programming Languages**: Python, R, SQL
+- **Data Analysis & Wrangling**: Pandas, NumPy, Data Cleaning, Data Transformation, Feature Engineering
+- **Machine Learning**: Scikit-learn, Supervised Learning, Unsupervised Learning, Nearest Neighbors, Regression, Classification, Model Evaluation
+- **Data Visualization**: Streamlit, Power BI, Tableau, Matplotlib, Seaborn
+- **Tools**: Jupyter Notebooks, Excel, PowerPoint
 
 ---
 
@@ -42,7 +42,9 @@ Here are some of the projects I’m working on:
 - **Analytics Workflows with Power BI**: Business analysis, dashboards, and presentations  
 - **Predictive Analytics**: Forecasting and predictive modeling in R  
 - **Data Management**: SQL and R for data cleaning and extraction  
-- **Foundations of Python**: Python scripting and pandas for business analytics  
+- **Foundations of Python**: Python scripting and pandas for business analytics
+- **Data Science**: Several Python projects for portfolio
+- **Unstructured Data Analytics**: Text, image, and video data analysis using machine learning
 
 ---
 
