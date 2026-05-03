@@ -58,3 +58,16 @@ Here are some of the projects I’m working on:
 
 - **Email**: tsantare@nd.edu  
 - **LinkedIn**: [www.linkedin.com/in/tommy-santarelli-792651329](https://www.linkedin.com/in/tommy-santarelli-792651329)
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tmsantar&show_icons=true&hide_border=true)
+
+---
+
+## 🔥 Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=tmsantar&hide_border=true)
+
+---
+
+## 💻 Top Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tmsantar&layout=compact&hide_border=true)
